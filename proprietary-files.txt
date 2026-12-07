@@ -12,12 +12,12 @@ product/etc/sysconfig/com.google.android.feature.FAST_PAIRING.xml
 vendor/etc/bluetooth/BCM4359C0.hcd
 
 ## DRM
+vendor/bin/hw/android.hardware.drm@1.0-service.castkey
 vendor/bin/device_renew_key.bin
 vendor/bin/generate_attestation_device_id
-vendor/bin/hw/android.hardware.drm@1.0-service.castkey
-vendor/etc/cert-chain.crt
-vendor/etc/init/android.hardware.drm@1.0-service.castkey.rc
 vendor/etc/init/hw/init.sabrina.product.rc
+vendor/etc/init/android.hardware.drm@1.0-service.castkey.rc
+vendor/etc/cert-chain.crt
 vendor/lib/libamavutils.so
 vendor/lib/libcast_auth.so
 vendor/lib/libckhidl.so
@@ -41,12 +41,12 @@ vendor/etc/init/led_control_service.rc
 ## Low Power Warning
 odm/bin/low_power_warning
 odm/etc/init/low_power_warning.rc
-odm/etc/lowPowerWarning/lowPowerWarningDefault.png
 odm/etc/lowPowerWarning/lowPowerWarning.wav
+odm/etc/lowPowerWarning/lowPowerWarningDefault.png
 
 ## Netflix
-vendor/etc/permissions/nrdp.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
+vendor/etc/permissions/nrdp.xml
 
 ## ODM
 odm/etc/etc/bluetooth/bt_vendor.conf
@@ -83,9 +83,9 @@ vendor/bin/tee_preload_fw
 vendor/bin/tee_provision
 vendor/etc/init/android.hardware.security.keymint-service.amlogic.rc
 vendor/etc/init/hdcp_tx22.rc
+vendor/etc/init/key_inject.rc
 vendor/etc/init/tee-supplicant.rc
 vendor/etc/init/tee_hdcp.rc
-vendor/etc/init/key_inject.rc
 vendor/etc/init/tee_preload_fw.rc
 vendor/etc/permissions/android.hardware.hardware_keystore.amlogic.xml
 vendor/etc/vintf/manifest/android.hardware.security.keymint-service-no-rkp.amlogic.xml
